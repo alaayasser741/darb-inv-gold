@@ -107,11 +107,8 @@ body{
 }
 .names span{
   display:block; max-width:100%; line-height:1.3; padding:.3em .14em; margin:-.28em -.14em;
-  background:linear-gradient(178deg,#fffdf3 0%,#f7e4b0 22%,#dcba6a 46%,#fff2cc 64%,#cfae5f 84%,#f4e3b4 100%);
-  -webkit-background-clip:text; background-clip:text; color:transparent;
-  -webkit-text-fill-color:transparent;
-  -webkit-text-stroke:.7px rgba(255,246,220,.34);
-  filter:drop-shadow(0 2px 0 rgba(0,0,0,.5));
+  color:var(--gold-l);
+  text-shadow:0 2px 0 rgba(0,0,0,.55),0 0 30px rgba(201,164,77,.28);
   overflow-wrap:break-word;
 }
 .names .amp{
@@ -152,9 +149,8 @@ body{
 }
 .hero__names span{
   display:inline-block; line-height:1.34; padding:.3em .14em; margin:-.28em -.12em; max-width:100%;
-  background:linear-gradient(178deg,#fffdf3,#f7e4b0 28%,#dcba6a 52%,#fff2cc 72%,#cfae5f);
-  -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;
-  -webkit-text-stroke:.6px rgba(255,246,220,.32);
+  color:var(--gold-l);
+  text-shadow:0 1px 0 rgba(0,0,0,.5),0 0 22px rgba(201,164,77,.22);
   overflow-wrap:break-word;
 }
 .hero__names .hero__amp{
